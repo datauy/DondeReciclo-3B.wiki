@@ -10,7 +10,7 @@ Rails 6.0.2.2
 * gem install rgeo-activerecord
 * gem install activerecord-postgis-adapter
 
-### En la base que queremos pasar a Gis:
+### psql database we want Gis:
 * CREATE EXTENSION postgis;
 
 ## Refrerences
