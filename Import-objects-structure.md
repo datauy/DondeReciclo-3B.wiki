@@ -34,14 +34,14 @@ La importación de rutas tiene como derivados 3 objetos que en caso de no existi
 ### Objetos derivados
 #### Localización
 Es la geometría compuesta con el nombre de la ruta:
-`{\
+{\
   name: feature.properties["Cobertura"],\
   geometry: feature.geometry\
-}`
+}
 #### SubPrograma
 El subprograma será creado con los siguientes campos de las features
-`sub_prog = {\
-   program: feature.properties["Programa"] (búsqueda por nombre del programa),\
+sub_prog = {\
+     program: feature.properties["Programa"] (búsqueda por nombre del programa),\
      city:  feature.properties["Ciudad"],\
      address: feature.properties["Dirección"],\
      email: feature.properties["Correo"],\
@@ -54,14 +54,14 @@ El subprograma será creado con los siguientes campos de las features
      receives_no: feature.properties["Material"],\
      action_link: feature.properties["Material"],\
      action_title: feature.properties["Material"]\
-   }`
+   }
 Además .de los campos antes mencionados serán agregados al subprograma todos los materiales o residuos pertenecientes al campo "Residuos" de la Feature.
 #### Zona
 La combinación de los anteriores complementados con datos específicos de la recolección conforman la Zona de Recolección. Dicha Zona se compone de los siguientes campos:
-` zone_data = {
+zone_data = {
    location: loc,
    sub_program: sub_program,
    is_route: TRUE,
    pick_up_type: feature.properties["Levante"],
    info
- }`
+}
