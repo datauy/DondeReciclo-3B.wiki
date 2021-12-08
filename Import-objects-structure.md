@@ -2,8 +2,8 @@
 Todas las estructuras geográficas serán bajo la especificación [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946)]
 ## Rutas
 ### Ejemplo
-`{ 
-  "type": "Feature",
+`{  
+  "type": "Feature",  
   "properties":
     { 
       "Telefono": string,
