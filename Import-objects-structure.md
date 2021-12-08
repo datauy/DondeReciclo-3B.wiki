@@ -49,11 +49,11 @@ sub_prog = {\
      name: feature.properties["Organizaci"],\
      full_name: feature.properties["OR_"] (En caso de no existir será utilizado la propiedad de "Organizaci"),\
      material: feature.properties["Material"],\
-     reception_conditions: feature.properties["Material"],\
-     receives: feature.properties["Material"],\
-     receives_no: feature.properties["Material"],\
-     action_link: feature.properties["Material"],\
-     action_title: feature.properties["Material"]\
+     reception_conditions: feature.properties["Condiciones"],\
+     receives: feature.properties["Recives"],\
+     receives_no: feature.properties["NoRecibe"],\
+     action_link: feature.properties["Link"],\
+     action_title: feature.properties["Accion"]\
    }
 Además .de los campos antes mencionados serán agregados al subprograma todos los materiales o residuos pertenecientes al campo "Residuos" de la Feature.
 #### Zona
