@@ -2,7 +2,7 @@
 Todas las estructuras geográficas serán bajo la especificación [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946)]
 ## Rutas
 ### Ejemplo
-{ 
+`{ 
   "type": "Feature",
   "properties":
     { 
@@ -18,5 +18,10 @@ Todas las estructuras geográficas serán bajo la especificación [GeoJSON](http
       "Cobertura": "Centro",
       "Reciclador": 1,
       "Organizaci": "Asociación de Recuperadores PUNTO VERDE",
-"InPoly_FID": 8, "SimPgnFlag": 0, "MaxSimpTol": 0.000027, "MinSimpTol": 0.000027 }, "geometry": Moltipolygon
-Example
+      "InPoly_FID": 8,
+      "SimPgnFlag": 0,
+      "MaxSimpTol": 0.000027,
+      "MinSimpTol": 0.000027
+  },
+  "geometry": Geometry Object (Moltipolygon)
+}`
