@@ -1,5 +1,5 @@
 # Estructura de Objetos para importación
-Todas las estructuras geográficas serán bajo la especificación [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946)]
+Todas las estructuras geográficas serán bajo la especificación [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946)
 ## Rutas
 La importación de rutas tiene como derivados 3 objetos que en caso de no existir uno igual con todas las propiedades mencionadas será creados.
 ### Especificación
@@ -28,18 +28,19 @@ La importación de rutas tiene como derivados 3 objetos que en caso de no existi
       "NoRecibe": string (Cosas que no se reciben en caso que sea necesaria la aclaración),\
       "Accion": string (Nombre de la acción a realizar con el subprograma),\
       "Link": string (Link de la acción a realizar con el subprograma, puede ser interno o externo como un link a whatsapp),\
+      "Informacion": string (Información de la Zona)
   }\
   "geometry": Geometry Object (Moltipolygon)\
-}`
+}
 ### Objetos derivados
 #### Localización
-Es la geometría compuesta con el nombre de la ruta:
+Es la geometría compuesta con el nombre de la ruta:\
 {\
   name: feature.properties["Cobertura"],\
   geometry: feature.geometry\
-}
+}\
 #### SubPrograma
-El subprograma será creado con los siguientes campos de las features
+El subprograma será creado con los siguientes campos de las features\
 sub_prog = {\
      program: feature.properties["Programa"] (búsqueda por nombre del programa),\
      city:  feature.properties["Ciudad"],\
@@ -54,14 +55,14 @@ sub_prog = {\
      receives_no: feature.properties["NoRecibe"],\
      action_link: feature.properties["Link"],\
      action_title: feature.properties["Accion"]\
-   }
-Además .de los campos antes mencionados serán agregados al subprograma todos los materiales o residuos pertenecientes al campo "Residuos" de la Feature.
+   }\
+Además de los campos antes mencionados serán agregados al subprograma todos los materiales o residuos pertenecientes al campo "Residuos" de la Feature.
 #### Zona
-La combinación de los anteriores complementados con datos específicos de la recolección conforman la Zona de Recolección. Dicha Zona se compone de los siguientes campos:
-zone_data = {
-   location: loc,
-   sub_program: sub_program,
-   is_route: TRUE,
-   pick_up_type: feature.properties["Levante"],
-   info
+La combinación de los anteriores complementados con datos específicos de la recolección conforman la Zona de Recolección. Dicha Zona se compone de los siguientes campos:\
+zone_data = {\
+   location: loc,\
+   sub_program: sub_program,\
+   is_route: TRUE,\
+   pick_up_type: feature.properties["Levante"],\
+   information: feature.properties["Informacion"]
 }
