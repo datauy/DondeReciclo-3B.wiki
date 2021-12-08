@@ -3,7 +3,7 @@ Todas las estructuras geográficas serán bajo la especificación [GeoJSON](http
 ## Rutas
 La importación de rutas tiene como derivados 3 objetos que en caso de no existir uno igual con todas las propiedades mencionadas será creados.
 ### Especificación
-`{\
+{\
   "type": "Feature",\
   "properties":\
     { \
@@ -28,7 +28,7 @@ La importación de rutas tiene como derivados 3 objetos que en caso de no existi
       "NoRecibe": string (Cosas que no se reciben en caso que sea necesaria la aclaración),\
       "Accion": string (Nombre de la acción a realizar con el subprograma),\
       "Link": string (Link de la acción a realizar con el subprograma, puede ser interno o externo como un link a whatsapp),\
-  },\
+  }\
   "geometry": Geometry Object (Moltipolygon)\
 }`
 ### Objetos derivados
