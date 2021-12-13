@@ -16,21 +16,21 @@ La importación de rutas tiene como derivados 3 objetos que en caso de no existi
       "Cobertura": string (nombre de la zona),\
       "Recives": string (descripción de las cosas que recibe),\
       "Organizaci": string (Nombre del subprograma u organización),\
-      "Material": 8,\
+      "Material": integer (id de material principal, por defecto toma el id: 8 [materiales reciclables]),\
       "OR_": string (Nombre completo del subprograma u organización),\
-      "Residuos": string (Campo separado por comas de materiales o residuos para asociar al subprograma),\
-      "Levante": integer en [
-        0: 'pick_up',\
-        1: 'take_out',\
-        2: 'deposit'\
-      ],\
+      "Residuos": string (Campo separado por comas de materiales o residuos para asociar al subprograma, hay que tener en cuenta que la búsqueda es exacta y case sensitive),\
+      "Levante": integer  (Refiere al tipo de recolección que se realiza) en [\
+        0: 'pick_up' (Levante a domicilio),\
+        1: 'take_out' (Levante por la puerta del domicilio),\
+        2: 'deposit' (Depósito en lugares específicos)\
+      ], \
       "Condiciones": string (Condiciones de recepción de los residuos),\
       "NoRecibe": string (Cosas que no se reciben en caso que sea necesaria la aclaración),\
-      "Accion": string (Nombre de la acción a realizar con el subprograma),\
-      "Link": string (Link de la acción a realizar con el subprograma, puede ser interno o externo como un link a whatsapp),\
-      "Informacion": string (Información de la Zona)
+      "Accion": string (Título del botón de la acción a realizar con el subprograma, por defecto "Solicitar recolección"),\
+      "Link": string (Link de la acción a realizar con el subprograma, puede ser interno (link a una página de la aplicación) o externo como un link a un correo electrónico o whatsapp, por defecto se usa el sistema de tickets de la plataforma),\
+      "Informacion": string (Información adicional de la Zona, como ser condiciones especiales de recepción, tipo de vehículo u otro)
   }\
-  "geometry": Geometry Object (Moltipolygon)\
+  "geometry": Geometry Object (Moltipolygon, referirse a documentación de [GeoJSON])\
 }
 ### Objetos derivados
 #### Localización
