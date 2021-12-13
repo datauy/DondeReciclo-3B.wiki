@@ -15,9 +15,9 @@ La importación de rutas tiene como derivados 3 objetos que en caso de no existi
       "Frecuencia": "Lunes, Martes, Miércoles, Jueves, Viernes, Sábad",\
       "Cobertura": string (nombre de la zona),\
       "Recives": string (descripción de las cosas que recibe),\
-      "Organizaci": string (Nombre de la organización),\
+      "Organizaci": string (Nombre del subprograma u organización),\
       "Material": 8,\
-      "OR_": string (Nombre completo de la organización),\
+      "OR_": string (Nombre completo del subprograma u organización),\
       "Residuos": string (Campo separado por comas de materiales o residuos para asociar al subprograma),\
       "Levante": integer en [
         0: 'pick_up',\
